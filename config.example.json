@@ -1,0 +1,9 @@
+{
+  "repositories": [
+    {
+      "url": "https://github.com/owner/repo",
+      "branch": "main"
+    }
+  ],
+  "output_dir": "./reports"
+}

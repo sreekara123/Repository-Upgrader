@@ -1,0 +1,2 @@
+[console_scripts]
+repo-upgrader = repo_upgrader.cli:main

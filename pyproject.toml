@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-upgrader"
+version = "0.1.0"
+description = "Scans public GitHub repositories for outdated dependencies, vulnerabilities, and insecure code patterns."
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "gitpython>=3.1.40",
+    "PyGithub>=2.1.1",
+    "packaging>=23.2",
+]
+
+[project.scripts]
+repo-upgrader = "repo_upgrader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+]
